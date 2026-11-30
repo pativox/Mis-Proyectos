@@ -1,0 +1,21 @@
+# Variables de entorno
+.env
+
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos locales
+data/raw/
+data/processed/
+
+# Logs
+logs/
+
+
